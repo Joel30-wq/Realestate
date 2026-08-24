@@ -1,0 +1,490 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263b68;
+    background-color: white;
+}
+
+.top-bar {
+    height: 38px;
+    background-color: #293d68;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 9%;
+    font-size: 11px;
+}
+
+.navbar {
+    height: 52px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 9%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo-circle {
+    width: 32px;
+    height: 32px;
+    border: 3px solid #f4515d;
+    border-radius: 50%;
+    color: #f4515d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.logo h2 {
+    color: #ed4d58;
+    font-size: 18px;
+}
+
+.logo h2 span {
+    font-weight: normal;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #777;
+    font-size: 12px;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #f4515d;
+}
+
+.submit-btn {
+    border: none;
+    background-color: #f4515d;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 3px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.hero {
+    height: 490px;
+    background-image: url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=85");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(31, 52, 86, 0.40);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 85%;
+    max-width: 1100px;
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+    color: #263f78;
+}
+
+.hero-content p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+    font-size: 13px;
+}
+
+.property-buttons {
+    display: flex;
+    margin-top: 35px;
+    margin-left: 35px;
+    gap: 10px;
+}
+
+.property-buttons button {
+    padding: 13px 25px;
+    border: none;
+    font-weight: bold;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.rent {
+    background-color: #f4515d;
+    color: white;
+}
+
+.sale {
+    background-color: white;
+    color: #263b68;
+}
+
+.search-box {
+    background-color: white;
+    padding: 14px;
+    margin-top: 25px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.search-box input,
+.search-box select {
+    height: 42px;
+    border: 1px solid #ddd;
+    padding: 0 13px;
+    outline: none;
+    color: #555;
+    background-color: white;
+    font-size: 11px;
+    flex: 1;
+}
+
+.search-box input {
+    min-width: 180px;
+}
+
+.advanced {
+    border: none;
+    background: none;
+    color: #555;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.search-btn {
+    height: 42px;
+    padding: 0 28px;
+    border: none;
+    border-radius: 3px;
+    background-color: #f4515d;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.slider-dots {
+    position: absolute;
+    bottom: 10px;
+    color: #111;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.featured {
+    padding: 60px 8% 50px;
+    text-align: center;
+}
+
+.featured h2,
+.cities h2 {
+    font-size: 28px;
+    color: #263f78;
+    margin-bottom: 10px;
+}
+
+.section-text {
+    color: #888;
+    font-size: 12px;
+    margin-bottom: 28px;
+}
+
+.property-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.property-card {
+    width: 32%;
+    background-color: white;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
+    text-align: left;
+}
+
+.property-image {
+    height: 190px;
+    position: relative;
+    overflow: hidden;
+}
+
+.property-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.property-count {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    background-color: white;
+    color: #555;
+    padding: 6px 10px;
+    border-radius: 15px;
+    font-size: 9px;
+    font-weight: bold;
+}
+
+.property-info {
+    padding: 15px;
+}
+
+.property-info small {
+    color: #888;
+    font-size: 11px;
+}
+
+.property-info h3 {
+    margin: 12px 0;
+    font-size: 16px;
+    color: #263b68;
+}
+
+.property-info a {
+    color: #f4515d;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.looking {
+    min-height: 280px;
+    position: relative;
+    background-image: url("https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.looking-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(240, 243, 244, 0.88);
+}
+
+.looking-content {
+    position: relative;
+    z-index: 2;
+}
+
+.looking h2 {
+    font-size: 28px;
+    color: #263f78;
+    margin-bottom: 10px;
+}
+
+.looking p {
+    color: #888;
+    font-size: 12px;
+}
+
+.looking-cards {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 30px;
+}
+
+.looking-card {
+    width: 140px;
+    height: 130px;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+}
+
+.looking-card i {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #263f78;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.looking-card h4 {
+    color: #333;
+    font-size: 11px;
+}
+
+.cities {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.city-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.city-card {
+    height: 180px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.city-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.city-card:hover img {
+    transform: scale(1.08);
+}
+
+.city-card h3 {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    color: white;
+    font-size: 15px;
+    text-shadow: 0 2px 5px black;
+}
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .search-box {
+        flex-wrap: wrap;
+    }
+
+    .search-box input,
+    .search-box select {
+        min-width: 150px;
+    }
+
+    .property-container {
+        flex-wrap: wrap;
+    }
+
+    .property-card {
+        width: 45%;
+    }
+
+    .city-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 650px) {
+    .top-bar {
+        display: none;
+    }
+
+    .navbar {
+        height: auto;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        height: 650px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .property-buttons {
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box select,
+    .advanced,
+    .search-btn {
+        width: 100%;
+    }
+
+    .property-card {
+        width: 100%;
+    }
+
+    .looking-cards {
+        flex-wrap: wrap;
+    }
+
+    .looking-card {
+        width: 130px;
+    }
+
+    .city-container {
+        grid-template-columns: 1fr;
+    }
+}
